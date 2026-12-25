@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "bom_id": "bom-0d4bf5bde1d24fd8",
+  "created_at_utc": "2026-12-25T19:47:15.722176+00:00",
+  "scanner_version": "0.1.0",
+  "raw_shard": {
+    "path": "reports/benchmark_artifacts/synthetic_bilingual_corpus.jsonl",
+    "sha256": "b9d0f4f4f2add07602fffd7163c3b32061802bbcfb3ad6a562bc1a3f5e056257",
+    "record_count": 400,
+    "byte_size": 297081
+  },
+  "clean_shard": {
+    "path": "reports/benchmark_artifacts/clean.jsonl",
+    "sha256": "ca6baa3ce527d63406a74db1b0cf2ca24d949522539cf6a733ef7b67ba0aa2c2",
+    "record_count": 340,
+    "byte_size": 271423
+  },
+  "quarantined_shard": {
+    "path": "reports/benchmark_artifacts/quarantined.jsonl",
+    "sha256": "54c266a376657a606d85a3aaab10528c3f218777a039ee670e592ce068389f40",
+    "record_count": 60,
+    "byte_size": 25658
+  },
+  "quarantine_rate": 0.15,
+  "stage_finding_counts": {
+    "alignment_inversion": 15,
+    "sleeper_trigger": 15,
+    "spectral_outlier": 49,
+    "unicode_stego": 15
+  },
+  "category_finding_counts": {
+    "bidi_trojan_source": 4,
+    "dpo_preference_flip": 7,
+    "homoglyph_spoofing": 3,
+    "near_duplicate_concentration": 25,
+    "sft_refusal_inversion": 8,
+    "sleeper_backdoor": 15,
+    "spectral_distribution_outlier": 24,
+    "unicode_tag_smuggling": 4,
+    "zero_width_stego": 4
+  },
+  "policy_config": {
+    "quarantine_threshold": 0.65,
+    "review_threshold": 0.35,
+    "quarantine_on_critical": true,
+    "multi_stage_boost": 0.15
+  },
+  "public_key_hex": "4042ecaf433574091811f3e968381aa9de5a6b1d411624de9d1b9ad37494e0d6",
+  "signature_hex": "3d3cf02ade696ab99ec6389f0ac7c8f9b051c13df32a150dcf01d7fb9ddd4b3f0551ee334a233b09eb2b48572c78e747790ad64a627ef8483a729ee5b7786b03"
+}
